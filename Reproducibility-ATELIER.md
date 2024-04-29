@@ -16,7 +16,9 @@ This dataset has been generated using the docker 5G tool to emulate the distribu
 Download all the 16 `tar.gz` files in the same directory and extract with the following command:
 
 ```
-cat *.tar.gz* | tar zxfc <output_dir> - -i
+cat *.tar.gz* > all.tar.gz
+gzip -d all.tar.gz
+tar -xf all.tar
 ```
 
 Avoid verbose output.
@@ -92,7 +94,9 @@ The data produced by the ATELIER traning are collected in multiple `tar.gz` file
 Please download all the parts before extracting the archive with the following command:
 
 ```
-cat *.tar.gz.part-* | tar zxfc <output_dir> - -i
+cat *.tar.gz* > all.tar.gz
+gzip -d all.tar.gz
+tar -xf all.tar
 ```
 
 Avoid verbose output.
