@@ -85,3 +85,23 @@ Inside the folder the structure is the following:
   - **vmaf.out**, output of the VMAF computation using FFMpeg
 - **statistics.csv**, intermediate output during the merge of the QoE and QoS statistics
 - **stat_updated.csv**, final CSV that describes the evolution of this experiemnt with all the information associated to it.
+
+### ATELIER training results
+
+The data produced by the ATELIER traning are collected in multiple `tar.gz` files on zenodo.
+Please download all the parts before extracting the archive with the following command:
+
+```
+cat *.tar.gz.part-* | tar zxfc <output_dir> - -i
+```
+
+Avoid verbose output.
+
+The folder structure is organized as follows:
+- **comparison-<video>-19-12-2023**, this folder contains the aggregated information from all the techniques `[trivial, SL, SL-RL]` and all the VMAF thresholds applied `[80, 90, 99]` and the plots generated using the aggregated information;
+- **comparison-<video>-<VMAF>-19-12-2023**, this folder separates the information for each VMAF level;
+- **sankey_plot**, this folder cotains the sankey plots generated;
+- **SL**, folder containing the results from the "self labeling" experiments;
+- **SL-RL**, folder containing the results from the "self labeling + reinforcement learning" experiments;
+- **Trivial**, folder containing the results from the "trivial" experiments;
+- **UMAP-plots**, UMAP generated plots
