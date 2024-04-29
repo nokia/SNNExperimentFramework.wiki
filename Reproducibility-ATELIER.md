@@ -16,7 +16,7 @@ This dataset has been generated using the docker 5G tool to emulate the distribu
 Download all the 16 `tar.gz` files in the same directory and extract with the following command:
 
 ```
-cat *.tar.gz | tar zxfc <output_dir> - -i
+cat *.tar.gz* | tar zxfc <output_dir> - -i
 ```
 
 Avoid verbose output.
